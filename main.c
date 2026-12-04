@@ -44,6 +44,7 @@ void setCursorPosition(int x, int y);    // Sets console cursor position to prev
 void hideCursor();                       // Hides the blinking console cursor
 
 
+// Aman's part:
 int main()
 {
   hideCursor();                          // Hides the annoying blinking cursor
@@ -72,7 +73,7 @@ int main()
 }
                   
 
-// Rakin's part:
+
 
 // Function to initialize game settings
 void setup()
@@ -111,8 +112,10 @@ void setCursorPosition(int x, int y)
     SetConsoleCursorPosition(hOut, Coord);                              // Moves cursor to specified (x,y) coordinates
 }
 
-// Function to draw the game board and characters
 
+// Rakin's part:
+
+// Function to draw the game board and characters
 void draw() 
 {
     setCursorPosition(0, 0);                                            // Resets cursor to top-left (0,0) to redraw frame smoothly
