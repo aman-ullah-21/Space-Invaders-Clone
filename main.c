@@ -71,9 +71,6 @@ int main()
 
   return 0;
 }
-                  
-
-
 
 // Function to initialize game settings
 void setup()
@@ -100,17 +97,16 @@ void hideCursor()
     info.dwSize = 100;
     info.bVisible = FALSE;                                              // Sets cursor visibility to false (hidden)
     SetConsoleCursorInfo(consoleHandle, &info);                         // Applies the console cursor setting
-
 }
 
 // Function to reset cursor position to top-left to avoid screen flickering
-
 void setCursorPosition(int x, int y) 
 {
     HANDLE hOut = GetStdHandle(STD_OUTPUT_HANDLE);
     COORD Coord = { (SHORT)x, (SHORT)y };
     SetConsoleCursorPosition(hOut, Coord);                              // Moves cursor to specified (x,y) coordinates
 }
+
 
 
 // Rakin's part:
@@ -128,7 +124,6 @@ void draw()
     printf("\n");
 
     // Draws the inner playfield area
-
     for (int y = 0; y < HEIGHT; y++) 
     {
         printf("#"); // Left border wall
@@ -140,7 +135,6 @@ void draw()
                 printf("^");
             }
             // Draws active bullet symbol '|'
-
             else if (bulletActive && x == bulletX && y == bulletY) 
             {
                 printf("|");
@@ -149,7 +143,6 @@ void draw()
             {
 
                 // Checks and draws active aliens represented by 'M'
-
                 bool isAlien = false;
                 for (int k = 0; k < NUM_ALIENS; k++) 
                 {
