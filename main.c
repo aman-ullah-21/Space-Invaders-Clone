@@ -73,6 +73,7 @@ int main()
                   
 
 // Rakin's part:
+
 // Function to initialize game settings
 void setup()
 {
@@ -180,6 +181,7 @@ void draw()
 
 
 // Aysha's part:
+
 // Handles real-time keyboard inputs from the player
 void input() 
 {
