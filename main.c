@@ -1,10 +1,4 @@
 
-/*
-=============================================
-            Space Invanders Clone             
-=============================================
-*/
-
 #include<stdio.h>        // Required for standard input/output functons [example: prinft()]
 #include<stdlib.h>       // Required for general utilities [example: system("cls")]
 #include<conio.h>        // Required for direct console keyboard input [example: _kbhit(), _getch()]
